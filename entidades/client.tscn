@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bw3fg42juh817"]
+
+[ext_resource type="Script" uid="uid://b3jpwnonqr1pq" path="res://Entidade/client.gd" id="1_0rpg6"]
+
+[node name="client" type="Node2D" unique_id=452084537]
+script = ExtResource("1_0rpg6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1729223283]
