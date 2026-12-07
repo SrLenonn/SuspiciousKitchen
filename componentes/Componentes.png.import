@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b34b4tk3xmgna"
-path="res://.godot/imported/Masculine_B_annoyed.png-895efb74caf0c8e7a6059de1a384092d.ctex"
+uid="uid://chaua7fiastl8"
+path="res://.godot/imported/Componentes.png-b5afa8f0d75f6cc393fb2d14e52e45fa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/portraits/Masculine_B/Masculine_B_annoyed.png"
-dest_files=["res://.godot/imported/Masculine_B_annoyed.png-895efb74caf0c8e7a6059de1a384092d.ctex"]
+source_file="res://componentes/Componentes.png"
+dest_files=["res://.godot/imported/Componentes.png-b5afa8f0d75f6cc393fb2d14e52e45fa.ctex"]
 
 [params]
 

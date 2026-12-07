@@ -1,8 +1,27 @@
 [gd_scene format=3 uid="uid://bw3fg42juh817"]
 
-[ext_resource type="Script" uid="uid://b3jpwnonqr1pq" path="res://Entidade/client.gd" id="1_0rpg6"]
+[ext_resource type="Script" uid="uid://b3jpwnonqr1pq" path="res://entidades/client.gd" id="1_0rpg6"]
+[ext_resource type="Texture2D" uid="uid://b8qkxyfnomj47" path="res://assets/portraits/character-sheet.png" id="2_8o6qt"]
+[ext_resource type="Texture2D" uid="uid://7amt70xn2mfr" path="res://assets/portraits/Hair.png" id="3_7s4by"]
+[ext_resource type="Texture2D" uid="uid://bk6ua8n6t752u" path="res://assets/portraits/Accessories-Sheet.png" id="4_h1yk7"]
 
 [node name="client" type="Node2D" unique_id=452084537]
 script = ExtResource("1_0rpg6")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1729223283]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1378379541]
+
+[node name="body" type="Sprite2D" parent="." unique_id=1729223283]
+position = Vector2(1, 1.0000305)
+texture = ExtResource("2_8o6qt")
+region_enabled = true
+region_rect = Rect2(0, 0, 64, 96)
+
+[node name="hair" type="Sprite2D" parent="." unique_id=1345446846]
+texture = ExtResource("3_7s4by")
+region_enabled = true
+region_rect = Rect2(-1, -1, 64, 96)
+
+[node name="acessories" type="Sprite2D" parent="." unique_id=1037297382]
+texture = ExtResource("4_h1yk7")
+region_enabled = true
+region_rect = Rect2(-1, -3, 64, 96)

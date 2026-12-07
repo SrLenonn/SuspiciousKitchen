@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxvva2q1f3bhc"
-path="res://.godot/imported/Hair_A_Feminine_B-base.png-7f3f9284021fdb66e5c052757a996709.ctex"
+uid="uid://bk6ua8n6t752u"
+path="res://.godot/imported/Accessories-Sheet.png-1524b7048faf164401ef21e8f80ca2b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/portraits/Feminine_B/Hair_A_Feminine_B-base.png"
-dest_files=["res://.godot/imported/Hair_A_Feminine_B-base.png-7f3f9284021fdb66e5c052757a996709.ctex"]
+source_file="res://assets/portraits/Accessories-Sheet.png"
+dest_files=["res://.godot/imported/Accessories-Sheet.png-1524b7048faf164401ef21e8f80ca2b0.ctex"]
 
 [params]
 

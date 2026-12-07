@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://4i61gnl00pns"
-path="res://.godot/imported/Yellow_hair-sheet.png-f1a548b44d3a3849be205205b2562918.ctex"
+uid="uid://b8qkxyfnomj47"
+path="res://.godot/imported/character-sheet.png-cf4e7c122ff6b540ece9c1a47e077d32.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/portraits/Hair/Yellow_hair-sheet.png"
-dest_files=["res://.godot/imported/Yellow_hair-sheet.png-f1a548b44d3a3849be205205b2562918.ctex"]
+source_file="res://assets/portraits/character-sheet.png"
+dest_files=["res://.godot/imported/character-sheet.png-cf4e7c122ff6b540ece9c1a47e077d32.ctex"]
 
 [params]
 

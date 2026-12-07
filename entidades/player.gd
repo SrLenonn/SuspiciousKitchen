@@ -2,6 +2,7 @@ extends Node2D
 class_name player
 
 var stress: int
+var inventory: Array[Resource] = []
 
 func _take_stress(amount: int) -> void:
 	stress -= amount

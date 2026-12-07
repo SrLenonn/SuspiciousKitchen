@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ll8jl74b0wfb"
-path="res://.godot/imported/Beard_C_masculine_A-base.png-2debde83a504d3480702dad1cbd377c6.ctex"
+uid="uid://7amt70xn2mfr"
+path="res://.godot/imported/Hair.png-476a913d30ffc1743bd4e24d4ce6ff18.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/portraits/Masculine_A/Beard_C_masculine_A-base.png"
-dest_files=["res://.godot/imported/Beard_C_masculine_A-base.png-2debde83a504d3480702dad1cbd377c6.ctex"]
+source_file="res://assets/portraits/Hair.png"
+dest_files=["res://.godot/imported/Hair.png-476a913d30ffc1743bd4e24d4ce6ff18.ctex"]
 
 [params]
 
