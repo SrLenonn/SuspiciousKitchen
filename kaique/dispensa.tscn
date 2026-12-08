@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c8rh62qg05g32"]
+
+[ext_resource type="Texture2D" uid="uid://so2pdj7asp35" path="res://kaique/cozinha top.jpg" id="1_f48uy"]
+[ext_resource type="Texture2D" uid="uid://dny40efh65q0u" path="res://kaique/foção eletrolux.webp" id="2_gcfa4"]
+[ext_resource type="Texture2D" uid="uid://cd43ta15pb7p7" path="res://kaique/armario legal com tamanhos.jpg" id="3_r33h2"]
+[ext_resource type="Texture2D" uid="uid://c8binqchtokyn" path="res://kaique/mesa.webp" id="4_8pwy3"]
+
+[node name="Dispensa" type="Node2D" unique_id=1657206850]
+
+[node name="BG" type="Sprite2D" parent="." unique_id=1309028324]
+position = Vector2(166.99998, 103)
+scale = Vector2(0.2820401, 0.28333333)
+texture = ExtResource("1_f48uy")
+
+[node name="FoçãoEletrolux" type="Sprite2D" parent="." unique_id=623860130]
+position = Vector2(106.00001, 106)
+scale = Vector2(0.058999997, 0.058999997)
+texture = ExtResource("2_gcfa4")
+
+[node name="ArmarioLegalComTamanhos" type="Sprite2D" parent="." unique_id=31005362]
+position = Vector2(233.99998, 85.00001)
+scale = Vector2(0.101906784, 0.10190677)
+texture = ExtResource("3_r33h2")
+
+[node name="Mesa" type="Sprite2D" parent="." unique_id=871327508]
+position = Vector2(178.35992, 161.09375)
+scale = Vector2(0.05180246, 0.051802475)
+texture = ExtResource("4_8pwy3")

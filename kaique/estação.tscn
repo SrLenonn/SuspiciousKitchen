@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cfdrgj70sj3i1"]
+
+[ext_resource type="Script" uid="uid://c7syjib3uuxv5" path="res://kaique/estação.gd" id="1_ry0re"]
+[ext_resource type="Texture2D" uid="uid://dny40efh65q0u" path="res://kaique/foção eletrolux.webp" id="2_1d1eu"]
+
+[node name="Estação" type="Node2D" unique_id=1965774130]
+script = ExtResource("1_ry0re")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1190145600]
+texture = ExtResource("2_1d1eu")
