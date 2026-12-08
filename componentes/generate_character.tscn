@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cwkc08xkmahjq"]
+
+[ext_resource type="Script" uid="uid://bmtigmlyoubpy" path="res://componentes/generate_character.gd" id="1_y01qv"]
+
+[node name="generate_character" type="Node2D" unique_id=592229502]
+script = ExtResource("1_y01qv")
+
+[node name="body" type="Node2D" parent="." unique_id=1320101477]
+
+[node name="hair" type="Node2D" parent="." unique_id=330054763]
+
+[node name="acessories" type="Node2D" parent="." unique_id=250382983]
