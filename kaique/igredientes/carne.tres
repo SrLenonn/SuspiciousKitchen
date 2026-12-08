@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://dy0g35xvr6hbu"]
+
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://kaique/ingredientes_base.gd" id="1_y6u6a"]
+[ext_resource type="Texture2D" uid="uid://cn4wj14lir7vr" path="res://kaique/fb486.png" id="2_medwq"]
+
+[resource]
+script = ExtResource("1_y6u6a")
+nome = "Carne"
+sprite = ExtResource("2_medwq")
+metadata/_custom_type_script = "uid://bv05coxrpsuqk"

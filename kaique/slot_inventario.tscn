@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://nuxxuao2so8b"]
+
+[ext_resource type="Script" uid="uid://bnylu45x2jomp" path="res://kaique/slot_controller.gd" id="1_pn7kr"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_8hvti"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_76nsp"]
+
+[node name="Slot Inventario" type="Control" unique_id=1698740853]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -260.0
+offset_bottom = -132.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pn7kr")
+
+[node name="BG" type="TextureRect" parent="." unique_id=460793116]
+modulate = Color(0, 0, 0.62352943, 1)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -30.0
+offset_top = -30.0
+offset_right = 30.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("PlaceholderTexture2D_8hvti")
+
+[node name="Icone" type="TextureRect" parent="." unique_id=1002906924]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("PlaceholderTexture2D_76nsp")
