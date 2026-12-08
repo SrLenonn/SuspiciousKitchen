@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://xhpqpd76cg7e"]
+
+[ext_resource type="Script" uid="uid://c5x0brrdoo8wb" path="res://Telas/page_1.gd" id="1_0s112"]
+[ext_resource type="Script" uid="uid://cn0asxo61hnd0" path="res://Telas/canvas_layer.gd" id="1_777yl"]
+[ext_resource type="Texture2D" uid="uid://b6rvvrr3m16c5" path="res://assets/pagina1.png" id="1_he0xd"]
+[ext_resource type="Texture2D" uid="uid://clvcioxqc8yoc" path="res://assets/Seta.png" id="2_0s112"]
+[ext_resource type="Texture2D" uid="uid://colfdf2f3pgxm" path="res://assets/pagina2.png" id="3_lxaln"]
+[ext_resource type="Script" uid="uid://ccr4qak6au7wj" path="res://Telas/page_2.gd" id="4_lxaln"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=682211245]
+script = ExtResource("1_777yl")
+
+[node name="Panel" type="Control" parent="." unique_id=1747260503]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="page1" type="Control" parent="Panel" unique_id=2033877774]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_0s112")
+
+[node name="Sprite2D" type="Sprite2D" parent="Panel/page1" unique_id=1186308294]
+position = Vector2(170, 100)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_he0xd")
+
+[node name="Button" type="Button" parent="Panel/page1" unique_id=1957973113]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -3.675
+anchor_top = -6.025
+anchor_right = -3.675
+anchor_bottom = -6.025
+offset_right = 748.0
+offset_bottom = 748.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.03, 0.03)
+offset_transform_visual_only = false
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 0.8862745)
+icon = ExtResource("2_0s112")
+flat = true
+metadata/_edit_use_anchors_ = true
+
+[node name="page2" type="Control" parent="Panel" unique_id=1405836364]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("4_lxaln")
+
+[node name="Sprite2D" type="Sprite2D" parent="Panel/page2" unique_id=1191473811]
+position = Vector2(170, 100)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_lxaln")
+
+[node name="Button" type="Button" parent="Panel/page2" unique_id=2022444163]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -6.425
+anchor_top = -6.0
+anchor_right = 12.075
+anchor_bottom = 12.5
+offset_right = 8.0
+offset_bottom = 8.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.03, 0.03)
+offset_transform_rotation = 3.1415927
+offset_transform_visual_only = false
+theme_override_colors/icon_hover_color = Color(1, 1, 1, 0.8901961)
+icon = ExtResource("2_0s112")
+flat = true
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Panel/page1/Button" to="Panel/page1" method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/page2/Button" to="Panel/page2" method="_on_button_pressed"]

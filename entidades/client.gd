@@ -19,22 +19,28 @@ var body_id: int = body_options.pick_random()
 var hair_id: int = set_hair(body_id,type)
 var acessories_id: int = set_acessorie(type)
 
-var bx: int = (body_id % body_columns) * SIZE.x
-var by: int = (body_id / body_columns) * SIZE.y
+var new_body: int = body_id
+
+var bx: int = (new_body % body_columns) * SIZE.x
+var by: int = (new_body / body_columns) * SIZE.y
 var hx: int = (hair_id % hair_columns) * SIZE.x
 var hy: int = (hair_id / hair_columns) * SIZE.y
 var ax: int = (acessories_id % acessories_columns) * SIZE.x
 var ay: int = (acessories_id / acessories_columns) * SIZE.y
 
+enum State {
+	parado,
+	alegre,
+	zangado
+}
+
+var current_state: State = State.alegre
+
 func _cause_stress() -> int:
 	return 2*nivel
 
-func _ready() -> void:
-	generate_character()
-	print("tipo: ", type)
-
 func generate_character():
-	body_id = randi_range(0, body_columns - 1)
+	new_body = randi_range(0, body_columns - 1)
 	hair_id = randi_range(0, hair_columns - 1)
 	acessories_id = randi_range(0, acessories_columns - 1)
 
@@ -96,6 +102,7 @@ func set_hair(value:int, type:String) -> int:
 	return new_id
 
 func set_acessorie(type:String) -> int:
+	
 	var new_id: int
 	
 	if type == "humano":
@@ -108,6 +115,25 @@ func set_acessorie(type:String) -> int:
 		new_id = 2
 	
 	return new_id
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+
+func new_state() -> void:
+	
+	match current_state:
+		State.parado:
+			new_body = body_id 
+			generate_character()
+		
+		State.alegre:
+			new_body = body_id + 1
+			generate_character()
+		
+		State.zangado:
+			new_body = body_id + 5
+			generate_character()
+
+func _ready() -> void:
+	print("tipo: ", type)
+
 func _process(delta: float) -> void:
+	new_state()
 	pass

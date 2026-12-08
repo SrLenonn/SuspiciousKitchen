@@ -19,9 +19,9 @@ region_rect = Rect2(0, 0, 64, 96)
 [node name="hair" type="Sprite2D" parent="." unique_id=1345446846]
 texture = ExtResource("3_7s4by")
 region_enabled = true
-region_rect = Rect2(-1, -1, 64, 96)
+region_rect = Rect2(0, 0, 64, 96)
 
 [node name="acessories" type="Sprite2D" parent="." unique_id=1037297382]
 texture = ExtResource("4_h1yk7")
 region_enabled = true
-region_rect = Rect2(-1, -3, 64, 96)
+region_rect = Rect2(0, 0, 64, 96)

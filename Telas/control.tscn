@@ -16,29 +16,30 @@ grow_vertical = 2
 script = ExtResource("1_grq12")
 
 [node name="background" type="Sprite2D" parent="." unique_id=605681374]
-position = Vector2(576, 324.00003)
-scale = Vector2(0.8, 0.6328126)
+position = Vector2(160.00002, 95.99997)
+scale = Vector2(0.22222222, 0.18750003)
 texture = ExtResource("1_phw3y")
 
 [node name="logo" type="Sprite2D" parent="." unique_id=896567030]
-position = Vector2(318.00003, 182)
-scale = Vector2(0.71052635, 0.7105263)
+position = Vector2(71.000015, 38)
+scale = Vector2(0.16148327, 0.16148326)
 texture = ExtResource("2_grq12")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1641491078]
 layout_mode = 1
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchors_preset = -1
+anchor_left = 1.628125
+anchor_top = 0.63541675
+anchor_right = 1.628125
+anchor_bottom = 2.2083333
 offset_left = -275.0
-offset_top = -302.0
 grow_horizontal = 0
-grow_vertical = 0
-scale = Vector2(0.5, 0.5)
+grow_vertical = 2
+scale = Vector2(0.2, 0.2)
 layout_direction = 1
 theme_override_constants/separation = 16
+metadata/_edit_use_anchors_ = true
+metadata/_edit_group_ = true
 
 [node name="começar" type="Button" parent="VBoxContainer" unique_id=1139860001]
 layout_mode = 2
