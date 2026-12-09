@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cfwvh07teihum"
-path="res://.godot/imported/fb440.png-e5da2e8128cb96fbe188e5c3e53355bc.ctex"
+uid="uid://ix5eaqwybd3b"
+path="res://.godot/imported/Rice.png-e9e9ea599793dc884bbfc8c3747a7223.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/fb440.png"
-dest_files=["res://.godot/imported/fb440.png-e5da2e8128cb96fbe188e5c3e53355bc.ctex"]
+source_file="res://assets/Rice.png"
+dest_files=["res://.godot/imported/Rice.png-e9e9ea599793dc884bbfc8c3747a7223.ctex"]
 
 [params]
 

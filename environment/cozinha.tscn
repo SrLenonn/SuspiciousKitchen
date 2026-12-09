@@ -31,5 +31,11 @@ position = Vector2(159, 86)
 
 [node name="CanvasLayer" parent="." unique_id=682211245 instance=ExtResource("5_1ev1e")]
 
+[node name="Button2" type="Button" parent="." unique_id=1537921912]
+offset_left = 288.0
+offset_top = 6.0
+offset_right = 296.0
+offset_bottom = 14.0
+
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="draw" from="client" to="." method="_on_client_draw"]

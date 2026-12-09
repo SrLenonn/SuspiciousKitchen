@@ -1,7 +1,0 @@
-[gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://bao2vpigqihxp"]
-
-[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_g4d4c"]
-
-[resource]
-script = ExtResource("1_g4d4c")
-metadata/_custom_type_script = "uid://bv05coxrpsuqk"

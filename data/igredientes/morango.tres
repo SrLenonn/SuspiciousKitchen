@@ -1,7 +1,11 @@
 [gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://dsm2krf1laq3q"]
 
 [ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_fx16x"]
+[ext_resource type="Texture2D" uid="uid://b8pemi0ihhc6p" path="res://assets/Strawberry.png" id="2_olmej"]
 
 [resource]
 script = ExtResource("1_fx16x")
+nome = "Morango"
+sprite = ExtResource("2_olmej")
+intolerancia = 3
 metadata/_custom_type_script = "uid://bv05coxrpsuqk"

@@ -3,10 +3,14 @@
 [ext_resource type="PackedScene" uid="uid://c2d8knulh5xcb" path="res://environment/cozinha.tscn" id="1_5xbni"]
 [ext_resource type="Script" uid="uid://bmus67uo1nf6t" path="res://nível/nível.gd" id="1_rgqoi"]
 [ext_resource type="PackedScene" uid="uid://cbxtv1rdiywpi" path="res://entidades/player.tscn" id="2_rgqoi"]
+[ext_resource type="PackedScene" uid="uid://c8rh62qg05g32" path="res://environment/dispensa.tscn" id="4_d7vqu"]
 
 [node name="nível" type="Node2D" unique_id=121146186]
 script = ExtResource("1_rgqoi")
 
-[node name="cozinha" parent="." unique_id=1432097583 instance=ExtResource("1_5xbni")]
+[node name="cozinha" parent="." unique_id=1432097583 node_paths=PackedStringArray("target") instance=ExtResource("1_5xbni")]
+target = NodePath("../Dispensa")
 
 [node name="player" parent="." unique_id=483655041 instance=ExtResource("2_rgqoi")]
+
+[node name="Dispensa" parent="." unique_id=1657206850 instance=ExtResource("4_d7vqu")]

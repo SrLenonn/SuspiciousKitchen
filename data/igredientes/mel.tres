@@ -1,7 +1,11 @@
 [gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://cel6322ugbsup"]
 
 [ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_113gb"]
+[ext_resource type="Texture2D" uid="uid://cuby3xs8xxv8f" path="res://assets/Honey.png" id="2_k5vym"]
 
 [resource]
 script = ExtResource("1_113gb")
+nome = "Mel"
+sprite = ExtResource("2_k5vym")
+intolerancia = 1
 metadata/_custom_type_script = "uid://bv05coxrpsuqk"

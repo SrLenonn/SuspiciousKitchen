@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Receitas" format=3 uid="uid://cp3s623uyc5dv"]
+
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_d338p"]
+[ext_resource type="Resource" uid="uid://bl064tod7m4hp" path="res://data/igredientes/maca.tres" id="2_038nn"]
+[ext_resource type="Resource" uid="uid://dy10eka6ht1dg" path="res://data/igredientes/leite.tres" id="3_xkgj1"]
+[ext_resource type="Script" uid="uid://dw6k0lq46x2rv" path="res://entidades/receitas_base.gd" id="4_ua7il"]
+[ext_resource type="Texture2D" uid="uid://cv6x5id03bwcr" path="res://assets/PieApple.png" id="5_uuyuk"]
+
+[resource]
+script = ExtResource("4_ua7il")
+nome = "Torta De Maçã"
+sprite = ExtResource("5_uuyuk")
+ingredientes = Array[ExtResource("1_d338p")]([ExtResource("2_038nn"), ExtResource("3_xkgj1")])
+metadata/_custom_type_script = "uid://dw6k0lq46x2rv"

@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://b6ltjnryy5dbp"]
 
 [ext_resource type="PackedScene" uid="uid://nuxxuao2so8b" path="res://entidades/slot_inventario.tscn" id="1_s4i8q"]
-[ext_resource type="Resource" uid="uid://cg8jbop1tbdi5" path="res://data/igredientes/alface.tres" id="2_t8xn6"]
-[ext_resource type="Resource" uid="uid://di3cghf5ykyym" path="res://data/igredientes/alho.tres" id="3_8moir"]
 
 [node name="Inventario" type="Control" unique_id=1761737036]
 layout_mode = 3
@@ -14,28 +12,26 @@ grow_vertical = 2
 
 [node name="Slot Inventario" parent="." unique_id=1698740853 instance=ExtResource("1_s4i8q")]
 layout_mode = 1
-anchors_preset = 15
-offset_right = 0.0
-offset_bottom = 0.0
-item_data = ExtResource("2_t8xn6")
 
-[node name="Slot Inventario2" parent="." unique_id=223008903 instance=ExtResource("1_s4i8q")]
+[node name="Slot Inventario2" parent="." unique_id=264681622 instance=ExtResource("1_s4i8q")]
 layout_mode = 1
-anchors_preset = 15
-offset_left = 134.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.0
+offset_left = -18.0
 offset_top = 1.0
-offset_right = -126.0
-offset_bottom = -131.0
-item_data = ExtResource("3_8moir")
+offset_right = 18.0
+offset_bottom = 37.0
+grow_vertical = 1
 
-[node name="Slot Inventario3" parent="." unique_id=2140294628 instance=ExtResource("1_s4i8q")]
+[node name="Slot Inventario3" parent="." unique_id=1356545082 instance=ExtResource("1_s4i8q")]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_bottom = 0.0
-offset_left = -30.0
-offset_top = 30.0
-offset_right = -30.0
-offset_bottom = 30.0
+offset_left = -37.0
+offset_right = -1.0
+offset_bottom = 36.0
 grow_horizontal = 0
 grow_vertical = 1

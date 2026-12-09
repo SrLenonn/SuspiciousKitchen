@@ -1,10 +1,10 @@
 [gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://di3cghf5ykyym"]
 
 [ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_iebee"]
-[ext_resource type="Texture2D" uid="uid://cfwvh07teihum" path="res://assets/fb440.png" id="2_ff7es"]
+[ext_resource type="Texture2D" uid="uid://ddkdjggwe7dgv" path="res://assets/Onion.png" id="2_y0mu2"]
 
 [resource]
 script = ExtResource("1_iebee")
 nome = "Alho"
-sprite = ExtResource("2_ff7es")
+sprite = ExtResource("2_y0mu2")
 metadata/_custom_type_script = "uid://bv05coxrpsuqk"

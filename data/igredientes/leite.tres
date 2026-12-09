@@ -1,7 +1,11 @@
 [gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://dy10eka6ht1dg"]
 
 [ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_77rhw"]
+[ext_resource type="Texture2D" uid="uid://dq4vkwweq4o01" path="res://assets/Stein.png" id="2_xiude"]
 
 [resource]
 script = ExtResource("1_77rhw")
+nome = "Leite"
+sprite = ExtResource("2_xiude")
+intolerancia = 2
 metadata/_custom_type_script = "uid://bv05coxrpsuqk"

@@ -1,7 +1,11 @@
 [gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://bl064tod7m4hp"]
 
 [ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_p2sav"]
+[ext_resource type="Texture2D" uid="uid://br56fj65f5sed" path="res://assets/Apple.png" id="2_oefsi"]
 
 [resource]
 script = ExtResource("1_p2sav")
+nome = "Maçã"
+sprite = ExtResource("2_oefsi")
+intolerancia = 3
 metadata/_custom_type_script = "uid://bv05coxrpsuqk"

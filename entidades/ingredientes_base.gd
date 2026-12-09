@@ -1,7 +1,7 @@
 extends Resource
 class_name IgredientesStatus
 
-enum Intolerancias {Alho, Prata, Leite}
+enum Intolerancias {Alho, Mel, Leite, Nada}
 
 @export var nome: String = ""
 @export var sprite: Texture2D

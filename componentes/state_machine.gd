@@ -15,7 +15,7 @@ func avaliar_intolerancia(type:String):
 	if character.type == "vampiro":
 		return IgredientesStatus.Intolerancias.Alho
 	if character.type == "zombie":
-		return IgredientesStatus.Intolerancias.Prata
+		return IgredientesStatus.Intolerancias.Mel
 	if character.type == "lobisomem":
 		return IgredientesStatus.Intolerancias.Leite
 	if character.type == "humano":

@@ -3,9 +3,12 @@
 [ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_qaj0a"]
 [ext_resource type="Resource" uid="uid://di3cghf5ykyym" path="res://data/igredientes/alho.tres" id="2_hpjqh"]
 [ext_resource type="Script" uid="uid://dw6k0lq46x2rv" path="res://entidades/receitas_base.gd" id="3_6j0a7"]
+[ext_resource type="Resource" uid="uid://bao2vpigqihxp" path="res://data/igredientes/arroz.tres" id="3_bp2nk"]
+[ext_resource type="Texture2D" uid="uid://dxj30lbtl6q2j" path="res://assets/Tart.png" id="5_lnix1"]
 
 [resource]
 script = ExtResource("3_6j0a7")
 nome = "Ensopado"
-ingredientes = Array[ExtResource("1_qaj0a")]([ExtResource("2_hpjqh")])
+sprite = ExtResource("5_lnix1")
+ingredientes = Array[ExtResource("1_qaj0a")]([ExtResource("2_hpjqh"), ExtResource("3_bp2nk")])
 metadata/_custom_type_script = "uid://dw6k0lq46x2rv"

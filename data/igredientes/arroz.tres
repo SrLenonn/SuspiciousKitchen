@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://bao2vpigqihxp"]
+
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_4uxwi"]
+[ext_resource type="Texture2D" uid="uid://ix5eaqwybd3b" path="res://assets/Rice.png" id="2_f68sx"]
+
+[resource]
+script = ExtResource("1_4uxwi")
+nome = "Arroz"
+sprite = ExtResource("2_f68sx")
+intolerancia = 3
+metadata/_custom_type_script = "uid://bv05coxrpsuqk"

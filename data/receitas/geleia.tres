@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Receitas" format=3 uid="uid://b0me6fdfl81my"]
+
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_7edea"]
+[ext_resource type="Resource" uid="uid://cel6322ugbsup" path="res://data/igredientes/mel.tres" id="2_gk215"]
+[ext_resource type="Resource" uid="uid://dsm2krf1laq3q" path="res://data/igredientes/morango.tres" id="3_3p2xt"]
+[ext_resource type="Script" uid="uid://dw6k0lq46x2rv" path="res://entidades/receitas_base.gd" id="3_gk215"]
+[ext_resource type="Texture2D" uid="uid://dl4jjosvewjgi" path="res://assets/Jam.png" id="5_q7plp"]
+
+[resource]
+script = ExtResource("3_gk215")
+nome = "Geleia"
+sprite = ExtResource("5_q7plp")
+ingredientes = Array[ExtResource("1_7edea")]([ExtResource("2_gk215"), ExtResource("3_3p2xt")])
+metadata/_custom_type_script = "uid://dw6k0lq46x2rv"
