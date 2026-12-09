@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Receitas" format=3 uid="uid://b0me6fdfl81my"]
+
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_7edea"]
+[ext_resource type="Resource" uid="uid://di3cghf5ykyym" path="res://data/igredientes/alho.tres" id="2_aap3i"]
+[ext_resource type="Script" uid="uid://dw6k0lq46x2rv" path="res://entidades/receitas_base.gd" id="3_gk215"]
+
+[resource]
+script = ExtResource("3_gk215")
+nome = "Ensopado"
+ingredientes = Array[ExtResource("1_7edea")]([ExtResource("2_aap3i")])
+metadata/_custom_type_script = "uid://dw6k0lq46x2rv"

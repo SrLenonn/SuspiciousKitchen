@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://dsm2krf1laq3q"]
+
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_fx16x"]
+
+[resource]
+script = ExtResource("1_fx16x")
+metadata/_custom_type_script = "uid://bv05coxrpsuqk"

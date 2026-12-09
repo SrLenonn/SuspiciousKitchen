@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b6ltjnryy5dbp"]
 
 [ext_resource type="PackedScene" uid="uid://nuxxuao2so8b" path="res://entidades/slot_inventario.tscn" id="1_s4i8q"]
-[ext_resource type="Resource" uid="uid://cg8jbop1tbdi5" path="res://kaique/igredientes/alface.tres" id="2_t8xn6"]
-[ext_resource type="Resource" uid="uid://di3cghf5ykyym" path="res://kaique/igredientes/alho.tres" id="3_8moir"]
+[ext_resource type="Resource" uid="uid://cg8jbop1tbdi5" path="res://data/igredientes/alface.tres" id="2_t8xn6"]
+[ext_resource type="Resource" uid="uid://di3cghf5ykyym" path="res://data/igredientes/alho.tres" id="3_8moir"]
 
 [node name="Inventario" type="Control" unique_id=1761737036]
 layout_mode = 3
