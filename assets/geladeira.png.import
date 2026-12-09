@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://chaua7fiastl8"
-path="res://.godot/imported/Componentes.png-b5afa8f0d75f6cc393fb2d14e52e45fa.ctex"
+uid="uid://btpq7pi0f5on3"
+path="res://.godot/imported/geladeira.png-2740160a62ec8775525a8f5cc22f8f58.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://componentes/Componentes.png"
-dest_files=["res://.godot/imported/Componentes.png-b5afa8f0d75f6cc393fb2d14e52e45fa.ctex"]
+source_file="res://assets/geladeira.png"
+dest_files=["res://.godot/imported/geladeira.png-2740160a62ec8775525a8f5cc22f8f58.ctex"]
 
 [params]
 
