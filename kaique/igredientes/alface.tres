@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="IgredientesStatus" format=3 uid="uid://cg8jbop1tbdi5"]
 
-[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://kaique/ingredientes_base.gd" id="1_sh64v"]
-[ext_resource type="Texture2D" uid="uid://ix5eaqwybd3b" path="res://kaique/fb478.png" id="2_gunf3"]
+[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://entidades/ingredientes_base.gd" id="1_sh64v"]
+[ext_resource type="Texture2D" uid="uid://ix5eaqwybd3b" path="res://assets/fb478.png" id="2_gunf3"]
 
 [resource]
 script = ExtResource("1_sh64v")

@@ -1,8 +1,0 @@
-[gd_resource type="Resource" script_class="Receitas" format=3 uid="uid://cp3s623uyc5dv"]
-
-[ext_resource type="Script" uid="uid://bv05coxrpsuqk" path="res://kaique/ingredientes_base.gd" id="1_biqpl"]
-[ext_resource type="Script" uid="uid://dw6k0lq46x2rv" path="res://kaique/receitas_base.gd" id="2_sejfx"]
-
-[resource]
-script = ExtResource("2_sejfx")
-metadata/_custom_type_script = "uid://dw6k0lq46x2rv"

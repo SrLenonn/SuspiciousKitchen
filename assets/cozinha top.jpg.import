@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dny40efh65q0u"
-path="res://.godot/imported/foção eletrolux.webp-14a0f0dde5bb031a819c9e12dae6ba13.ctex"
+uid="uid://so2pdj7asp35"
+path="res://.godot/imported/cozinha top.jpg-d51eb1dbee5712a31d59dc0c23477138.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://kaique/foção eletrolux.webp"
-dest_files=["res://.godot/imported/foção eletrolux.webp-14a0f0dde5bb031a819c9e12dae6ba13.ctex"]
+source_file="res://assets/cozinha top.jpg"
+dest_files=["res://.godot/imported/cozinha top.jpg-d51eb1dbee5712a31d59dc0c23477138.ctex"]
 
 [params]
 

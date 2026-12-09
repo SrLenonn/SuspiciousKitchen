@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://nuxxuao2so8b"]
 
-[ext_resource type="Script" uid="uid://bnylu45x2jomp" path="res://kaique/slot_controller.gd" id="1_pn7kr"]
+[ext_resource type="Script" uid="uid://bnylu45x2jomp" path="res://entidades/slot_controller.gd" id="1_pn7kr"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_8hvti"]
 
@@ -8,6 +8,7 @@
 
 [node name="Slot Inventario" type="Control" unique_id=1698740853]
 layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_right = -260.0

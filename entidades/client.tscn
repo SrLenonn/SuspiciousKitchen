@@ -5,7 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://7amt70xn2mfr" path="res://assets/portraits/Hair.png" id="3_7s4by"]
 [ext_resource type="Texture2D" uid="uid://bk6ua8n6t752u" path="res://assets/portraits/Accessories-Sheet.png" id="4_h1yk7"]
 [ext_resource type="PackedScene" uid="uid://cwkc08xkmahjq" path="res://componentes/generate_character.tscn" id="5_jkpwh"]
-[ext_resource type="Script" uid="uid://bmtigmlyoubpy" path="res://componentes/generate_character.gd" id="6_a8l51"]
 [ext_resource type="PackedScene" uid="uid://db71o2uswj51q" path="res://componentes/state_machine.tscn" id="7_e7nnk"]
 
 [node name="client" type="Node2D" unique_id=452084537]
@@ -22,14 +21,13 @@ region_rect = Rect2(0, -1, 64, 96)
 [node name="hair" type="Sprite2D" parent="appearance" unique_id=1345446846]
 texture = ExtResource("3_7s4by")
 region_enabled = true
-region_rect = Rect2(-1, 0, 64, 96)
+region_rect = Rect2(-2, 0, 64, 96)
 
 [node name="acessories" type="Sprite2D" parent="appearance" unique_id=1037297382]
 texture = ExtResource("4_h1yk7")
 region_enabled = true
-region_rect = Rect2(-1, -5, 64, 96)
+region_rect = Rect2(-2, -6, 64, 96)
 
 [node name="generate_character" parent="." unique_id=592229502 instance=ExtResource("5_jkpwh")]
-script = ExtResource("6_a8l51")
 
 [node name="state_machine" parent="." unique_id=557308473 instance=ExtResource("7_e7nnk")]

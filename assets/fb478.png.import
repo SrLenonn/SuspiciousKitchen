@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8binqchtokyn"
-path="res://.godot/imported/mesa.webp-cdcb67cfd013859e644636a1e870b74b.ctex"
+uid="uid://ix5eaqwybd3b"
+path="res://.godot/imported/fb478.png-8f796c2f4815e5dbae3b809d4fd003a5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://kaique/mesa.webp"
-dest_files=["res://.godot/imported/mesa.webp-cdcb67cfd013859e644636a1e870b74b.ctex"]
+source_file="res://assets/fb478.png"
+dest_files=["res://.godot/imported/fb478.png-8f796c2f4815e5dbae3b809d4fd003a5.ctex"]
 
 [params]
 

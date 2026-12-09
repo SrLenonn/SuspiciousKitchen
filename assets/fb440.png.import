@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://so2pdj7asp35"
-path="res://.godot/imported/cozinha top.jpg-5e26ab9209abf0847e51f1219c81654c.ctex"
+uid="uid://cfwvh07teihum"
+path="res://.godot/imported/fb440.png-e5da2e8128cb96fbe188e5c3e53355bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://kaique/cozinha top.jpg"
-dest_files=["res://.godot/imported/cozinha top.jpg-5e26ab9209abf0847e51f1219c81654c.ctex"]
+source_file="res://assets/fb440.png"
+dest_files=["res://.godot/imported/fb440.png-e5da2e8128cb96fbe188e5c3e53355bc.ctex"]
 
 [params]
 

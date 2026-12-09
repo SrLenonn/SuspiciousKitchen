@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://c8rh62qg05g32"]
 
-[ext_resource type="Texture2D" uid="uid://so2pdj7asp35" path="res://kaique/cozinha top.jpg" id="1_f48uy"]
-[ext_resource type="Texture2D" uid="uid://dny40efh65q0u" path="res://kaique/foção eletrolux.webp" id="2_gcfa4"]
-[ext_resource type="Texture2D" uid="uid://cd43ta15pb7p7" path="res://kaique/armario legal com tamanhos.jpg" id="3_r33h2"]
-[ext_resource type="Texture2D" uid="uid://c8binqchtokyn" path="res://kaique/mesa.webp" id="4_8pwy3"]
+[ext_resource type="Texture2D" uid="uid://so2pdj7asp35" path="res://assets/cozinha top.jpg" id="1_f48uy"]
+[ext_resource type="Texture2D" uid="uid://dny40efh65q0u" path="res://assets/foção eletrolux.webp" id="2_gcfa4"]
+[ext_resource type="Texture2D" uid="uid://cd43ta15pb7p7" path="res://assets/armario legal com tamanhos.jpg" id="3_r33h2"]
+[ext_resource type="Texture2D" uid="uid://c8binqchtokyn" path="res://assets/mesa.webp" id="4_8pwy3"]
 
 [node name="Dispensa" type="Node2D" unique_id=1657206850]
 

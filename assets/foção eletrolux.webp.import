@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cd43ta15pb7p7"
-path="res://.godot/imported/armario legal com tamanhos.jpg-d63ca05f2231fc494db8550af7e0ceb7.ctex"
+uid="uid://dny40efh65q0u"
+path="res://.godot/imported/foção eletrolux.webp-1e2fab8c35d5cd85dd72982e22502430.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://kaique/armario legal com tamanhos.jpg"
-dest_files=["res://.godot/imported/armario legal com tamanhos.jpg-d63ca05f2231fc494db8550af7e0ceb7.ctex"]
+source_file="res://assets/foção eletrolux.webp"
+dest_files=["res://.godot/imported/foção eletrolux.webp-1e2fab8c35d5cd85dd72982e22502430.ctex"]
 
 [params]
 

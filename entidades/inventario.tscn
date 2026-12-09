@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b6ltjnryy5dbp"]
 
-[ext_resource type="PackedScene" uid="uid://nuxxuao2so8b" path="res://kaique/slot_inventario.tscn" id="1_s4i8q"]
+[ext_resource type="PackedScene" uid="uid://nuxxuao2so8b" path="res://entidades/slot_inventario.tscn" id="1_s4i8q"]
 [ext_resource type="Resource" uid="uid://cg8jbop1tbdi5" path="res://kaique/igredientes/alface.tres" id="2_t8xn6"]
 [ext_resource type="Resource" uid="uid://di3cghf5ykyym" path="res://kaique/igredientes/alho.tres" id="3_8moir"]
 
@@ -15,6 +15,8 @@ grow_vertical = 2
 [node name="Slot Inventario" parent="." unique_id=1698740853 instance=ExtResource("1_s4i8q")]
 layout_mode = 1
 anchors_preset = 15
+offset_right = 0.0
+offset_bottom = 0.0
 item_data = ExtResource("2_t8xn6")
 
 [node name="Slot Inventario2" parent="." unique_id=223008903 instance=ExtResource("1_s4i8q")]
