@@ -7,9 +7,8 @@ Suspicious Kitchen é um jogo de investigação e culinária, enquanto tenta man
 
 A organização do projeto segue o seguinte padrão:
 
-- docs/ : Documentos referentes ao game design e direção artística do jogo
+- docs/ : Documentos referentes à lógica do jogo
 - sgdd/ : Documento principal do jogo (Short Game Design Document)
-- entidades/ : Documento que lista as entidades, suas funções dentro do jogo, e as relações entre si
-- componentes/ : Documento focado em apresentar as componentes das entidades e suas relações dentro do jogo
-- src/ : Área destinada ao código fonte do jogo
+- entidades/ : Área destinada ao código das entidades
+- componentes/ : Área destinada ao código dos componentes
 - assets/ : Área destinada ao deposito dos elementos gráficos do jogo (itens, cenários, personagens, etc...)
