@@ -7,4 +7,4 @@ func _ready() -> void:
 	button.button_down.connect(usar_estacao)
 	
 func usar_estacao():
-	print("agua")
+	print("não implementado")

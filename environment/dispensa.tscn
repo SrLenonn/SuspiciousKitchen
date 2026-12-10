@@ -21,11 +21,13 @@ scale = Vector2(0.249, 0.249)
 texture = ExtResource("1_ixcji")
 
 [node name="Fogão" parent="." unique_id=1965774130 instance=ExtResource("3_1r3c5")]
-position = Vector2(162.00002, 156)
-scale = Vector2(0.19999999, 0.19999999)
+position = Vector2(167, 158)
+scale = Vector2(0.25, 0.25)
 
 [node name="Button" type="Button" parent="." unique_id=1909266818]
-offset_left = 12.0
-offset_top = 19.0
-offset_right = 20.0
-offset_bottom = 27.0
+offset_left = 7.0
+offset_top = 8.0
+offset_right = 61.0
+offset_bottom = 25.0
+theme_override_font_sizes/font_size = 6
+text = "Ir para o balcão"
