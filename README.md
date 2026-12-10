@@ -12,3 +12,7 @@ A organização do projeto segue o seguinte padrão:
 - entidades/ : Área destinada ao código das entidades
 - componentes/ : Área destinada ao código dos componentes
 - assets/ : Área destinada ao deposito dos elementos gráficos do jogo (itens, cenários, personagens, etc...)
+
+## Gameplay
+
+(https://youtu.be/YBuj2ddmx1o?si=aagnxgAZCf3A47rs)
