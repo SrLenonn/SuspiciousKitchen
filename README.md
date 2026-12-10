@@ -14,7 +14,4 @@ A organização do projeto segue o seguinte padrão:
 - assets/ : Área destinada ao deposito dos elementos gráficos do jogo (itens, cenários, personagens, etc...)
 
 ## Gameplay
-
-<video width="320" height="240" controls>
-  <source src="Video prog jogos.mp4" type="video/mp4">
-</video>
+Representação de jogabilidade do jogo em "Video prog jogos.mp4"
