@@ -15,4 +15,6 @@ A organização do projeto segue o seguinte padrão:
 
 ## Gameplay
 
-(https://youtu.be/YBuj2ddmx1o?si=aagnxgAZCf3A47rs)
+<video width="320" height="240" controls>
+  <source src="Video prog jogos.mp4" type="video/mp4">
+</video>
